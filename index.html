@@ -1,0 +1,28 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Visitor Log Application</title>
+        <!-- CSS -->
+        <link rel="stylesheet" type="text/css" href="style.css">
+    </head>
+    <body>
+        <div class="hero-image">
+            <div>
+                <h1 id="welcomeSign">Visitor Loading...</h1> 
+                <p id="status">Status: unknown</p>
+            </div>
+        </div>
+       <script>
+        // Set the variables
+            let firstName="Super";
+            let lastName="Student";
+            let fullName=firstName+lastName
+
+        // Add-pop-up
+        window.alert ("Welcome " + firstName+ lastName + "!")
+        document.getElementById("welcomeSign").innerHTML= "Welcome " + fullName + " !"
+       </script>
+    </body>
+    </html>
